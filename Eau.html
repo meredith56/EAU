@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title> Asproqualee </title>
+     <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0000FF',
+            primaryDark: '#FF7F50',
+            glass: 'rgba(25,0,255,0,12)'
+          },
+          backdropBlur: {
+             
+            xs: '6px'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class=" overflow-x-hidden bg-black text-white">
+    <header class="relative z-20">
+    <section class="relative h-screen bg-cover bg-center" style="background-image: url('./Water/image01.jpeg');">
+   <div class="absolute inset-0 bg-black/50"></div>
+    <div class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+      <div>
+        <h1 class="text-lg font-semibold">Asproqualee</h1>
+        <p class="text-xs text-white/70">Protéger l’eau, préserver la vie</p>
+      </div>
+         <na  class="hidden md:flex items-center gap-8 text-sm text-white/90 bg-white-100">
+            <a href="#" class="text-white-700"> Accueil </a>
+            <a href="#" class="text-white-700"> Notre Mission </a>
+            <a href="#" class="text-white-700"> Vos Action </a>
+            <a href="#" class="text-white-700"> Eau & Santé </a>
+            <a href="#"class="text-white-700"> S'impliquer </a>
+            <a href="#"class="text-white-700"> Actualités </a>
+            <a href="#"class="text-white-700"> Contact </a>
+        </na>
+      <a href="#"
+        class="bg-orange-300 text-black px-5 py-2 rounded-full text-sm font-medium hover:bg-pink-400 transition">
+        Faire un don
+      </a>
+    </div>
+  <div class="relative z-10 flex flex-col items-center justify-center text-center px-6 min-h-[85vh]">
+    <div
+      class="mb-6 px-5 py-2 rounded-full bg-glass backdrop-blur-xs text-sm border border-white/20">
+       Asproqualee - Protection de l'Eau et de l'Environnement
+    </div>
+    <h2 class="text-4xl md:text-6xl font-bold leading-tight">
+      Protéger l'Eau Préserver<br />
+      <span class="text-primary">la Vie</span>
+    </h2>
+    <p class="mt-6 max-w-2xl text-white/80 text-base md:text-lg">
+      Nous agissons pour protéger la qualité de l'eau, prévenir les maladies
+      hydriques et préserver l'environnement pour les générations futures.
+    </p>
+    <div class="mt-10 flex flex-col sm:flex-row gap-4">
+
+      <a href="#"
+        class="bg-primary text-black px-8 py-3 rounded-full font-medium hover:bg-primaryDark transition flex items-center gap-2 justify-center">
+        Rejoindre nos actions 
+      </a>
+       <a href="#"
+        class="px-8 py-3 rounded-full border border-white/30 bg-glass backdrop-blur-xs hover:bg-white/20 transition flex items-center gap-2 justify-center">
+         Découvrir notre mission
+      </a>
+
+    </div>
+  </header>
+</body>
+</html>
